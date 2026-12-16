@@ -19,7 +19,7 @@ This tape consists of approximately twenty minutes of raw footage from the TVTV 
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/taxi-police.jpg"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/taxi-police.jpg" alt="Police with batons surround a taxi as tear gas drifts over a crowd"/>
   </div>
 </div>
 

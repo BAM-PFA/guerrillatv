@@ -15,7 +15,7 @@ excerpt_separator: <!-- more -->
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/tvtv-rap-sesh-2.jpg" alt="TVTV's self-documenting 'Washington Bureau' hashes out politics and practicalities while shooting Gerald Ford's America. Left to Right: Megan Williams, Jody Sibert, Wendy Appel, Skip Blumberg"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/tvtv-rap-sesh-2.jpg" alt="TVTV's self-documenting 'Washington Bureau' hashes out politics and practicalities while shooting Gerald Ford's America. Left to Right: Megan Williams, Jody Sibert, Wendy Appel, Skip Blumberg"/>
     <p class="small"><i>TVTV's self-documenting "Washington Bureau" hashes out politics and practicalities while shooting Gerald Ford's America. L-R: Megan Williams, Jody Sibert, Wendy Appel, Skip Blumberg</i></p>
   </div>
 </div>
@@ -29,7 +29,7 @@ Top Value Television, or TVTV, was a guerrilla video production collective that 
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/rather-brokaw.jpg" alt="Maureen Orth (right) interviews Catherine Mackin (NBC), the first female floor reporter, as Gloria Steinem passes by at the 1972 Democratic Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/rather-brokaw.jpg" alt="Dan Rather and Tom Brokaw seated on the lawn outside the White House, with onlookers behind a rope line"/>
     <p class="small"><i>Dan Rather (left) and Tom Brokaw wait for the story outside the White House on the afternoon of Nixon's resignation</i></p>
   </div>
 </div>
@@ -44,7 +44,7 @@ In the 1970s, network television stations typically used 16mm film, which they e
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/allen-ronald.jpg" alt="Allen Rucker posing with Ronald McDonald while shooting ADLAND"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/allen-ronald.jpg" alt="Allen Rucker posing with Ronald McDonald while shooting ADLAND"/>
     <p class="small"><i>Allen Rucker with his Portapak and Ronald McDonald while shooting Adland (1973)</i></p>
   </div>
 </div>
@@ -60,7 +60,7 @@ Video thus freed TVTV from the burden of film and enabled them to abandon the co
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/gfa-un-hilton.jpg" alt="UN officials at a function in the Washington DC Hilton"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/gfa-un-hilton.jpg" alt="UN officials at a function in the Washington DC Hilton"/>
     <p class="small"><i>TVTV catches the upper crust of UN delegates at the Washington, D.C. Hilton while shooting Gerald Ford's America</i></p>
   </div>
 </div>
@@ -74,7 +74,7 @@ Looking back from the present—in which “alternative facts” and disinformat
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/cronkite.jpg" alt="Walter Cronkite at the 1972 Republican National Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/cronkite.jpg" alt="Walter Cronkite at the 1972 Republican National Convention"/>
     <p class="small"><i>Walter Cronkite in his shirtsleeves after the 1972 National Conventions</i></p>
   </div>
 </div>
@@ -90,7 +90,7 @@ Among other things, TVTV aimed to expose “the underbelly of broadcast TV.” I
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/gfa-family.jpg" alt="Upstate New York family discusses president Ford"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/gfa-family.jpg" alt="Upstate New York family discusses president Ford"/>
     <p class="small"><i>A middle American family, proud to have their name mentioned by president Ford on national television; from the outtakes of Gerald Ford's America</i></p>
   </div>
 </div>
@@ -108,7 +108,7 @@ In particular, Hubert Humphrey is a perennial presence in TVTV’s coverage, squ
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/byrd-driver.jpg" alt="Senator Robert Byrd and a Capitol Subway driver filmed by TVTV"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/byrd-driver.jpg" alt="Senator Robert Byrd and a Capitol Subway driver filmed by TVTV"/>
     <p class="small"><i>Senator Robert Byrd and an African-American driver for the Capitol Subway watch themselves on a monitor, from tape shot by TVTV moments earlier; from the outtakes of Gerald Ford's America</i></p>
   </div>
 </div>
@@ -124,7 +124,7 @@ Sadly, all weird things must come to an end. <i>Gerald Ford’s America</i> was 
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/tom-mccall.jpg" alt="Oregon Governor Tom McCall interviewed in November 1974"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/tom-mccall.jpg" alt="Oregon Governor Tom McCall interviewed in November 1974"/>
     <p class="small"><i>Oregon Governor Tom McCall on Ford's meat-and-potatoes appeal three months into Ford's presidency</i></p>
   </div>
 </div>
@@ -133,7 +133,7 @@ Sadly, all weird things must come to an end. <i>Gerald Ford’s America</i> was 
 
 <div class="row my-2">
   <div class="col-md-4">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/brian-frye.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/brian-frye.jpg" alt="Portrait of Brian Frye"/>
   </div>
   <div class="col-md-8 text-right">
     <p><i>Brian L. Frye is Spears-Gilbert Professor of Law at the University of Kentucky College of Law. His research focuses on intellectual property and legal history, especially in relation to the arts. He is also a <a href="https://www.rogerebert.com/reviews/our-nixon-2013">filmmaker</a> and film programmer.</i></p>
@@ -142,7 +142,7 @@ Sadly, all weird things must come to an end. <i>Gerald Ford’s America</i> was 
 
 <div class="row my-2">
   <div class="col-md-4">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/maybell-romero.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/maybell-romero.jpg" alt="Portrait of Maybell Romero"/>
   </div>
   <div class="col-md-8 text-right">
     <p><i>Maybell Romero is an Associate Professor of Law at Northern Illinois University College of Law, where she teaches Criminal Law, Criminal Law, and Constitutional Law. Her research focuses on criminal legal system ethics, law and rurality, and juvenile justice.</i></p>

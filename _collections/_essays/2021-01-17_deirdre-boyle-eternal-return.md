@@ -17,7 +17,7 @@ excerpt_separator: <!-- more -->
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/hoffman.jpg" alt="newspaper clipping from review of TVTV program In Hiding"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/hoffman.jpg" alt="newspaper clipping from review of TVTV program In Hiding"/>
     <p class="small"><i>Abbie Hoffman in TVTV's controversial interview with the fugitive Yippie, </i>In Hiding<i> (1975), which aired briefly on WNET public television.</i></p>
   </div>
 </div>
@@ -32,7 +32,7 @@ There was another way of getting video to viewers. Half-inch videotapes initiall
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/wallace-delegate.png" alt="image of a presidential convention delegate on a video monitor"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/wallace-delegate.png" alt="image of a presidential convention delegate on a video monitor"/>
     <p class="small"><i>A delegate for Southern Democratic presidential candidate George Wallace watches an interview TVTV taped with her moments earlier, a novel experience in 1972. From </i>The World's Largest TV Studio<i> (1972).</i></p>
   </div>
 </div>
@@ -43,7 +43,7 @@ There was another way of getting video to viewers. Half-inch videotapes initiall
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/portapak.jpg" alt="nude man demonstrates a portapak"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/portapak.jpg" alt="nude man demonstrates a portapak"/>
     <p class="small"><i>Michael Shamberg demonstrates a Sony Portapak in his book, </i>Guerrilla Television<i>.</i></p>
   </div>
 </div>
@@ -57,7 +57,7 @@ Early video history has yet to inspire today’s media innovators if my beloved 
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/scrapbook-page.jpg" alt="page from TVTV's production scrapbook for The World's Largest TV Studio"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/scrapbook-page.jpg" alt="page from TVTV's production scrapbook for The World's Largest TV Studio"/>
     <p class="small"><i>A page from TVTV's <a href="{{ site.baseurl }}/paper-archives/2020-07-15_worlds-largest-tv-studio-scrapbook.html">scrapbook</a> made during the production of </i>The World's Largest TV Studio<i> (1972).</i></p>
   </div>
 </div>
@@ -70,7 +70,7 @@ It took a lot more time than anyone expected for new media to create an alternat
 
 <div class="row my-2">
   <div class="col-md-4">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/deirdre-boyle.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/deirdre-boyle.jpg" alt="Portrait of Deirdre Boyle"/>
   </div>
   <div class="col-md-8 text-right">
     <h2>Deirdre Boyle</h2>

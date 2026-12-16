@@ -47,6 +47,9 @@
     iframe.attr("src", iframe.data("src"));
     iframe.removeClass('iframe-overlaid').addClass("iframe-loaded mx-auto");
     close.removeClass("closer-hidden").addClass("closer");
+    // keyboard users: take the thumbnail out of the tab order and move focus to the close button
+    image.closest("button").attr({"tabindex": "-1", "aria-hidden": "true"});
+    close.trigger("focus");
     $(this).css({ 'cursor' : '' });
     <!-- alert(event.target.id) -->
     $("#POOP").removeClass("iframe-div-container").addClass("iframe-div-container-null");
@@ -64,6 +67,8 @@
     image.removeClass("fade-out");
     iframe.removeClass("iframe-loaded mx-auto").addClass("iframe-overlaid");
     closer.removeClass("closer").addClass("closer-hidden");
+    // return focus to the thumbnail that opened the video
+    image.closest("button").removeAttr("tabindex aria-hidden").trigger("focus");
   }
 </script>
 

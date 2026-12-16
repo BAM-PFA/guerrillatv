@@ -12,7 +12,7 @@ image: /assets/images/ice-cream.jpg
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/ice-cream.jpg"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/ice-cream.jpg" alt="Three TVTV members crowded together, sharing an ice cream cone"/>
   </div>
 </div>
 
@@ -22,7 +22,7 @@ image: /assets/images/ice-cream.jpg
 
 <div class="row my-2">
     <div class="col-md-4 col-lg-3">
-      <image style="width: 100%" src="{{ site.baseurl }}/assets/images/chip-gear.jpg"/>
+      <img style="width: 100%" src="{{ site.baseurl }}/assets/images/chip-gear.jpg" alt="Chip Lord in a headband, standing among video monitors and recording equipment"/>
     </div>
     <div class="col-md-8 col-xl-6 text-right">
       <h2>Chip Lord</h2>
@@ -34,7 +34,7 @@ image: /assets/images/ice-cream.jpg
 
 <div class="row my-2">
   <div class="col-md-4 col-lg-3">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/marquez-2.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/marquez-2.jpg" alt="Hudson Marquez drawing at a desk covered with papers"/>
   </div>
   <div class="col-md-8 col-xl-6 text-right">
     <h2>Hudson Marquez</h2>
@@ -46,7 +46,7 @@ image: /assets/images/ice-cream.jpg
 
 <div class="row my-2">
   <div class="col-md-4 col-lg-3">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/rucker-2.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/rucker-2.jpg" alt="Allen Rucker reclining on a couch, reading"/>
   </div>
   <div class="col-md-8 col-xl-6 text-right">
     <h2>Allen Rucker</h2>
@@ -60,7 +60,7 @@ image: /assets/images/ice-cream.jpg
 
 <div class="row my-2">
   <div class="col-md-4 col-lg-3">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/williams-shamberg-gear.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/williams-shamberg-gear.jpg" alt="Megan Williams and Michael Shamberg surveying portable video equipment"/>
   </div>
   <div class="col-md-8 col-xl-6 text-right">
     <h2>Michael Shamberg</h2>
@@ -72,7 +72,7 @@ image: /assets/images/ice-cream.jpg
 
 <div class="row my-2">
   <div class="col-md-4 col-lg-3">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/williams-3.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/williams-3.jpg" alt="Megan Williams in a headscarf and sunglasses"/>
   </div>
   <div class="col-md-8 col-xl-6 text-right">
     <h2>Megan Williams</h2>

@@ -16,7 +16,7 @@ excerpt_separator: <!-- more -->
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/maureen-orth_catherine-mackin-NBC_gloria-steinem_sm.jpg" alt="Maureen Orth (right) interviews Catherine Mackin (NBC), the first female floor reporter, as Gloria Steinem passes by at the 1972 Democratic Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/maureen-orth_catherine-mackin-NBC_gloria-steinem_sm.jpg" alt="Maureen Orth (right) interviews Catherine Mackin (NBC), the first female floor reporter, as Gloria Steinem passes by at the 1972 Democratic Convention"/>
     <p class="small"><i>Maureen Orth (right) interviews Catherine Mackin (NBC), the first female floor reporter, as Gloria Steinem passes by at the 1972 Democratic Convention</i></p>
   </div>
 </div>
@@ -25,7 +25,7 @@ Crises of relevance are old hat today. Whether it’s the rush to relate to Blac
 
 <div class="row">
   <div class="col-6 my-2 mx-auto">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/wltvs-086.jpg" alt="VTV catches a tired Walter Cronkite in the aftermath of the 1972 Democratic Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/wltvs-086.jpg" alt="VTV catches a tired Walter Cronkite in the aftermath of the 1972 Democratic Convention"/>
     <p class="small"><i>TVTV catches a tired Walter Cronkite in the aftermath of the 1972 Democratic Convention</i></p>
   </div>
 </div>
@@ -37,7 +37,7 @@ Crises of relevance are old hat today. Whether it’s the rush to relate to Blac
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/tourist-cops.jpg" alt="A tourist photographs riot police en route to quell a protest at the 1972 Republican Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/tourist-cops.jpg" alt="A tourist photographs riot police en route to quell a protest at the 1972 Republican Convention"/>
     <p class="small"><i>A tourist photographs riot police en route to quell a protest at the 1972 Republican Convention</i></p>
   </div>
 </div>
@@ -49,7 +49,7 @@ Crises of relevance are old hat today. Whether it’s the rush to relate to Blac
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/reagan.jpg" alt="Ronald Reagan in TVTV's fisheye lens at the 1972 Republican National Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/reagan.jpg" alt="Ronald Reagan in TVTV's fisheye lens at the 1972 Republican National Convention"/>
     <p class="small"><i>Ronald Reagan in TVTV's fisheye lens at the 1972 Republican National Convention</i></p>
   </div>
 </div>
@@ -58,7 +58,7 @@ Crises of relevance are old hat today. Whether it’s the rush to relate to Blac
 
 <div class="row">
   <div class="col my-2 mx-auto">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/gfa-tv-in-tv-out.jpg" alt="Skip Blumberg and Andy Mann make an impromptu two-camera experiment between interviewing senators for Gerald Ford's America"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/gfa-tv-in-tv-out.jpg" alt="Skip Blumberg and Andy Mann make an impromptu two-camera experiment between interviewing senators for Gerald Ford's America"/>
     <p class="small"><i>Skip Blumberg and Andy Mann make an impromptu two-camera experiment between interviewing senators for Gerald Ford's America</i></p>
   </div>
 </div>
@@ -70,7 +70,7 @@ Crises of relevance are old hat today. Whether it’s the rush to relate to Blac
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/dan-rather.jpg" alt="Dan Rather exits 'the world's largest TV studio' after the 1972 Deomcratic National Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/dan-rather.jpg" alt="Dan Rather exits 'the world's largest TV studio' after the 1972 Deomcratic National Convention"/>
     <p class="small"><i>Dan Rather exits "the world's largest TV studio" after the 1972 Deomcratic National Convention</i></p>
   </div>
 </div>
@@ -81,7 +81,7 @@ Some TVTV members, like Megan Williams and Skip Blumberg, remained in the docume
 
 <div class="row my-2">
   <div class="col-md-4">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/rick-prelinger.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/rick-prelinger.jpg" alt="Portrait of Rick Prelinger"/>
   </div>
   <div class="col-md-8 text-right">
     <p><i>Rick Prelinger is co-founder of San Francisco's <a href="http://www.prelingerlibrary.org/">Prelinger Library</a> and the Chair of the Department of Film & Digital Media at UC Santa Cruz. He is known for his radical championing of amateur and non-Hollywood media, and as host of <a href="https://vimeo.com/335998108">Lost Landscapes</a> screenings that show small-gauge home movies as a window into history from the bottom up.</i></p>

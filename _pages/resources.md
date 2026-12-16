@@ -13,13 +13,14 @@ image: /assets/images/guerrilla-tv.jpg
     </p>
   </div>
   <div class="col-sm-4 col-xl-2 mx-auto">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/cam-boat.jpg" />
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/cam-boat.jpg" alt="A long-haired camera operator films from the bow of a boat, with high-rise hotels along the shore"/>
   </div>
 </div>
 
 ---
 
-# TVTV Now
+## TVTV Now
+{: .h1}
 
 Eight of the standalone TVTV programs are available from the original TVTV members to stream or download on [tvtvnow.com](http://www.tvtvnow.com/)
 
@@ -37,19 +38,21 @@ Eight of the standalone TVTV programs are available from the original TVTV membe
     </p>
   </div>
   <div class="col-xs-6 col-md-4 text-center">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/lotu.jpg" />
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/lotu.jpg" alt="Still from The Lord of the Universe: a young man in ornate robes seated on a stage before microphones"/>
     <i>Image courtesy EAI</i>
   </div>
 </div>
 ---
 
-# Electronic Arts Intermix
-# Video Data Bank
+## Electronic Arts Intermix
+{: .h1}
+## Video Data Bank
+{: .h1}
 
 <div class="row">
   <div class="col-sm text-center">
-    <image style="width: 25%" src="{{ site.baseurl }}/assets/images/eai-logo.png" />
-    <image style="width: 25%" src="{{ site.baseurl }}/assets/images/vdb_logo.png" />
+    <img style="width: 25%" src="{{ site.baseurl }}/assets/images/eai-logo.png" alt="Electronic Arts Intermix logo"/>
+    <img style="width: 25%" src="{{ site.baseurl }}/assets/images/vdb_logo.png" alt="Video Data Bank logo"/>
   </div>
 </div>
 
@@ -59,11 +62,12 @@ EAI and Video Data Bank are two major resources in North America for video and m
 
 ---
 
-# "TVTV: Video Revolutionaries" (2018)
+## "TVTV: Video Revolutionaries" (2018)
+{: .h1}
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <a href="http://firstrunfeatures.com/tvtvdvd.html"><image style="width: 25%" src="{{ site.baseurl }}/assets/images/tvtv-doc.jpg" /></a>
+    <a href="http://firstrunfeatures.com/tvtvdvd.html"><img style="width: 25%" src="{{ site.baseurl }}/assets/images/tvtv-doc.jpg" alt="TVTV: Video Revolutionaries DVD at First Run Features"/></a>
   </div>
 </div>
 <div class="row">
@@ -79,11 +83,12 @@ Read a review from *Vulture* [here](https://www.vulture.com/2018/11/paul-goldsmi
 
 ---
 
-# Radical Software
+## Radical Software
+{: .h1}
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 30%" src="{{ site.baseurl }}/assets/images/rad-soft.jpg" />
+    <img style="width: 30%" src="{{ site.baseurl }}/assets/images/rad-soft.jpg" alt="Cover of Radical Software, Number 4, Summer 1971"/>
   </div>
 </div>
 <div class="row">
@@ -98,13 +103,14 @@ All eleven *Radical Software* issues are available to browse, read and download 
 
 ---
 
-# Ant Farm
+## Ant Farm
+{: .h1}
 
 Ant Farm was deeply interwoven into the video and conceptual art scenes of the 1970s. Members crossed over into many other groups, with varying degrees of collaboration: Chip Lord, Hudson Marquez, Doug Michels, Curtis Schreier, and others contributed to or were core members of TVTV.
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 40%" src="{{ site.baseurl }}/assets/images/ant-farm.jpg" />
+    <img style="width: 40%" src="{{ site.baseurl }}/assets/images/ant-farm.jpg" alt="Snapshot of three Ant Farm members, labeled Doug, Chip, and Curtech"/>
   </div>
 </div>
 <div class="row">
@@ -117,11 +123,12 @@ Ant Farm was deeply interwoven into the video and conceptual art scenes of the 1
 
 ---
 
-# Raindance Corporation
+## Raindance Corporation
+{: .h1}
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 40%" src="{{ site.baseurl }}/assets/images/guerrilla-tv.jpg" />
+    <img style="width: 40%" src="{{ site.baseurl }}/assets/images/guerrilla-tv.jpg" alt="Cover of Guerrilla Television by Michael Shamberg and Raindance Corporation"/>
   </div>
 </div>
 <div class="row">
@@ -134,11 +141,12 @@ Ant Farm was deeply interwoven into the video and conceptual art scenes of the 1
 
 ---
 
-# Videofreex
+## Videofreex
+{: .h1}
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <a href="https://videofreex.com/"><image style="width: 40%" src="{{ site.baseurl }}/assets/images/videofreex.jpg" /></a>
+    <a href="https://videofreex.com/"><img style="width: 40%" src="{{ site.baseurl }}/assets/images/videofreex.jpg" alt="Videofreex website"/></a>
   </div>
 </div>
 <div class="row">
@@ -153,11 +161,12 @@ The group soon grew to ten full-time members--including Chuck Kennedy, Nancy Cai
 
 ---
 
-# Tribal Vision Network
+## Tribal Vision Network
+{: .h1}
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 40%" src="{{ site.baseurl }}/assets/images/sears.jpg" />
+    <img style="width: 40%" src="{{ site.baseurl }}/assets/images/sears.jpg" alt="A man sits cross-legged inside a van fitted out with video equipment, books, and rugs"/>
   </div>
 </div>
 <div class="row">
@@ -170,10 +179,11 @@ The group soon grew to ten full-time members--including Chuck Kennedy, Nancy Cai
 
 ---
 
-# Portable Channel
+## Portable Channel
+{: .h1}
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <a href="http://www.vsw.org/collections/watch-portable-channel-videos/night-at-the-planetarium-1971/"><image style="width: 40%" src="{{ site.baseurl }}/assets/images/portable-channel.png" /></a>
+    <a href="http://www.vsw.org/collections/watch-portable-channel-videos/night-at-the-planetarium-1971/"><img style="width: 40%" src="{{ site.baseurl }}/assets/images/portable-channel.png" alt="Watch Night at the Planetarium (1971) by Portable Channel at Visual Studies Workshop"/></a>
   </div>
 </div>
 <div class="row">
