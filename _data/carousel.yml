@@ -1,12 +1,22 @@
 images:
   - image: /assets/images/poster.jpg
+    alt: "Top Value Television Video Scrapbooks poster: the TVTV van drawn over a map of the United States, surrounded by press quotes"
   - image: /assets/images/hudson-chip-van.jpg
+    alt: "Hudson Marquez and Chip Lord standing in front of the TVTV media van"
   - image: /assets/images/beautiful-miami-beach.jpg
+    alt: "Scrapbook collage headed &quot;Miami Beach, Fla., June 30 72,&quot; with photos of hotels and the beach"
   - image: /assets/images/breakfast.jpg
+    alt: "Black-and-white video still of three people eating breakfast around a kitchen table"
   - image: /assets/images/nixon.jpg
+    alt: "Collage of Richard Nixon portraits above a Miami Beach hotel, labeled &quot;National Republican Convention&quot;"
   - image: /assets/images/convention.jpg
+    alt: "Video still of the Miami Beach convention hall, its wall painted &quot;Demo &amp; G.O.P. National Conventions&quot;"
   - image: /assets/images/rather2.jpg
+    alt: "Video still of Dan Rather in close-up on the crowded convention floor"
   - image: /assets/images/log.jpg
+    alt: "Handwritten TVTV tape log headed &quot;Oscars: Log&quot;"
   - image: /assets/images/presspass.jpg
+    alt: "Allen Rucker&apos;s TVTV press pass for 1972 convention coverage"
   - image: /assets/images/labels.jpg
+    alt: "Three blank TVTV videotape labels with fields for title, tape number, date and location"
   # - image: /guerrillatv/assets/images/tv.jpg

@@ -212,3 +212,10 @@ button.closer-hidden {
 a {
   color: #0056b3;
 }
+
+/* Links inside running text need a non-color cue (WCAG 1.4.1) */
+main p a,
+main li a,
+footer p a {
+  text-decoration: underline;
+}
