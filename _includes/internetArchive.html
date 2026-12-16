@@ -1,1 +1,1 @@
-<iframe src="https://archive.org/embed/{{ include.id }}" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+<iframe title="Video: {{ include.title | default: page.title | default: "player" | escape }}" src="https://archive.org/embed/{{ include.id }}" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
