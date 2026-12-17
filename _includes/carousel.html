@@ -29,7 +29,7 @@
         <div class="carousel__track">
           <ul>
             {% for item in site.data.carousel.images %}
-            <li class="carousel__slide" role="img" aria-label="{{ item.alt }}" style="background-image: url('{{ item.image }}');"></li>
+            <li class="carousel__slide" style="background-image: url('{{ item.image }}');"><span role="img" aria-label="{{ item.alt }}"></span></li>
             {% endfor %}
           </ul>
         </div>
