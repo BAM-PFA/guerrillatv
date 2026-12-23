@@ -25,7 +25,7 @@ Crises of relevance are old hat today. Whether it’s the rush to relate to Blac
 
 <div class="row">
   <div class="col-6 my-2 mx-auto">
-    <img style="width:100%" src="{{ site.baseurl }}/assets/images/wltvs-086.jpg" alt="VTV catches a tired Walter Cronkite in the aftermath of the 1972 Democratic Convention"/>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/wltvs-086.jpg" alt="TVTV catches a tired Walter Cronkite in the aftermath of the 1972 Democratic Convention"/>
     <p class="small"><i>TVTV catches a tired Walter Cronkite in the aftermath of the 1972 Democratic Convention</i></p>
   </div>
 </div>
@@ -70,8 +70,8 @@ Crises of relevance are old hat today. Whether it’s the rush to relate to Blac
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <img style="width:100%" src="{{ site.baseurl }}/assets/images/dan-rather.jpg" alt="Dan Rather exits 'the world's largest TV studio' after the 1972 Deomcratic National Convention"/>
-    <p class="small"><i>Dan Rather exits "the world's largest TV studio" after the 1972 Deomcratic National Convention</i></p>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/dan-rather.jpg" alt="Dan Rather exits 'the world's largest TV studio' after the 1972 Democratic National Convention"/>
+    <p class="small"><i>Dan Rather exits "the world's largest TV studio" after the 1972 Democratic National Convention</i></p>
   </div>
 </div>
 

@@ -7,9 +7,9 @@ services:
     working_dir: /site
     command: >
       sh -c "gem list -i bundler -v 2.1.4 >/dev/null || gem install bundler -v 2.1.4 &&
-             bundle _2.1.4_ install &&
-             bundle _2.1.4_ exec jekyll serve --host 0.0.0.0 --port 4010
-               --livereload --livereload-port 35740 --force_polling"
+      bundle _2.1.4_ install &&
+      bundle _2.1.4_ exec jekyll serve --host 0.0.0.0 --port 4010
+      --livereload --livereload-port 35740 --force_polling"
     ports:
       - "127.0.0.1:4010:4010"
       - "127.0.0.1:35740:35740"

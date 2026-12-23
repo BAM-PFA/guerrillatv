@@ -47,9 +47,10 @@
     iframe.attr("src", iframe.data("src"));
     iframe.removeClass('iframe-overlaid').addClass("iframe-loaded mx-auto");
     close.removeClass("closer-hidden").addClass("closer");
-    // keyboard users: take the thumbnail out of the tab order and move focus to the close button
-    image.closest("button").attr({"tabindex": "-1", "aria-hidden": "true"});
+    // keyboard users: move focus to the close button first, then take the thumbnail
+    // out of the tab order (aria-hidden must not be set while it still holds focus)
     close.trigger("focus");
+    image.closest("button").attr({"tabindex": "-1", "aria-hidden": "true"});
     $(this).css({ 'cursor' : '' });
     <!-- alert(event.target.id) -->
     $("#POOP").removeClass("iframe-div-container").addClass("iframe-div-container-null");

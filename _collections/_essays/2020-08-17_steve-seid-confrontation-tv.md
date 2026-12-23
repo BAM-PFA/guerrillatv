@@ -200,7 +200,7 @@ But there are still more treasures to be found in the resurfaced source footage,
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <img style="width:100%" src="{{ site.baseurl }}/assets/images/skip-cronkite.jpg" alt="Skip Blumberg interviews Walter Cronkite athte 1972 RNC"/>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/skip-cronkite.jpg" alt="Skip Blumberg interviews Walter Cronkite at the 1972 RNC"/>
     <p class="small"><i>Skip Blumberg interviews Walter Cronkite at the 1972 Republican National Convention.</i></p>
   </div>
 </div>

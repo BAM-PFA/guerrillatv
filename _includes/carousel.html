@@ -6,7 +6,7 @@
 <div class="carousel__holder mx-auto">
     <div class="carousel" role="radiogroup" aria-label="TVTV photo slideshow">
         {% for item in site.data.carousel.images %}
-          <input class="carousel__activator" type="radio" name="carousel" id="{{ letters[forloop.index0] }}" aria-label="Show photo {{ forloop.index }} of {{ forloop.length }}" {% if forloop.first %}checked="checked"{% endif %} />
+          <input class="carousel__activator" type="radio" name="carousel" id="{{ letters[forloop.index0] }}" aria-label="Show photo {{ forloop.index }} of {{ forloop.length }}" aria-describedby="carousel-alt-{{ forloop.index }}" {% if forloop.first %}checked="checked"{% endif %} />
         {% endfor %}
         {% for item in site.data.carousel.images %}
           {% if forloop.index == forloop.length %}
@@ -29,7 +29,7 @@
         <div class="carousel__track">
           <ul>
             {% for item in site.data.carousel.images %}
-            <li class="carousel__slide" style="background-image: url('{{ item.image }}');"><span role="img" aria-label="{{ item.alt }}"></span></li>
+            <li class="carousel__slide" style="background-image: url('{{ item.image }}');"><span role="img" id="carousel-alt-{{ forloop.index }}" aria-label="{{ item.alt }}"></span></li>
             {% endfor %}
           </ul>
         </div>

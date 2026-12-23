@@ -163,7 +163,7 @@ And then there’s this:
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-10.jpg" alt="meme comparing Kimberly Guilfoyle to sreaming Nazi in Raiders of the Lost Ark"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-10.jpg" alt="meme comparing Kimberly Guilfoyle to screaming Nazi in Raiders of the Lost Ark"/>
 		<p class="small"><i>Kimberly Guilfoyle/Nazi from</i>Raiders of the Lost Ark<i> meme. August 24, 2020. Author unknown.</i></p>
   </div>
 </div>

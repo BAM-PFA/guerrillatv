@@ -45,7 +45,7 @@ Eight of the standalone TVTV programs are available from the original TVTV membe
 ---
 
 ## Electronic Arts Intermix and Video Data Bank
-{: .h1}
+<h2 class="h1" id="electronic-arts-intermix"><span id="video-data-bank"></span>Electronic Arts Intermix and Video Data Bank</h2>
 
 <div class="row">
   <div class="col-sm text-center">
