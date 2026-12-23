@@ -5,6 +5,7 @@
 
 .header-wordmark {
   background-color: rgb(223, 223, 223);
+  color: #495057; /* 6:1 on the grey bar; Bootstrap text-muted was ~3.5:1 */
   font-family: 'Montserrat', sans-serif;
   font-weight: 800;
 }
@@ -26,7 +27,7 @@
 
 div.jumbotron span {
   /* color: #df702c; */
-  background-color: rgba(204, 204, 204, 0.5);
+  background-color: rgba(255, 255, 255, 0.85); /* min 10.9:1 for body text over any photo */
 }
 
 .iframe-container {
@@ -188,4 +189,33 @@ div.jumbotron span {
   100% {
     opacity:0;
   }
+}
+
+/* Raw-footage tiles: thumbnail and close controls are <button>s for keyboard access */
+.iframe-thumb {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+button.closer,
+button.closer-hidden {
+  background: transparent;
+  border: 0;
+  text-align: left;
+}
+
+/* Bootstrap's default link blue (#007bff) is 3.98:1 on white; this is 7.04:1 */
+a {
+  color: #0056b3;
+}
+
+/* Links inside running text need a non-color cue (WCAG 1.4.1) */
+main p a,
+main li a,
+footer p a {
+  text-decoration: underline;
 }

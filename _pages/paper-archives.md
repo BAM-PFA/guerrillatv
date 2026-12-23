@@ -16,14 +16,14 @@ image: /assets/images/worlds-largest.jpg
     </p>
   </div>
   <div class="col-sm-4 col-xl-2 text-right mx-auto">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/booth.gif"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/booth.gif" alt="Orange-tinted photo-booth portrait of a long-haired TVTV member"/>
     <p><i>TVTV members mugging for the photo booth while in Miami for the 1972 National Party Conventions</i></p>
   </div>
 </div>
 
 <!-- <div class="row">
   <div class="col-sm-12  col-xl-8 text-center mx-auto">
-    <image style="width: 80%" src="{{ site.baseurl }}/assets/images/worlds-largest.jpg"/>
+    <img style="width: 80%" src="{{ site.baseurl }}/assets/images/worlds-largest.jpg" alt="Red-tinted promotional graphic for The World's Largest TV Studio: &quot;Top Value Television covers the 1972 Democratic Convention&quot;"/>
   </div>
 </div> -->
 

@@ -16,7 +16,7 @@ description: <i>The Prime Time Survey</i> was TVTV's report on the state of vide
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/prime-time-survey-02.jpg" alt="a page from TVTV's Prime Time Survey booklet"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/prime-time-survey-02.jpg" alt="a page from TVTV's Prime Time Survey booklet"/>
   </div>
 </div>
 
@@ -36,6 +36,6 @@ The book ends, of course, with a vision for the future, beginning with a rip-roa
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/prime-time-survey-03.jpg" alt="a page from TVTV's Prime Time Survey booklet"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/prime-time-survey-03.jpg" alt="a page from TVTV's Prime Time Survey booklet"/>
   </div>
 </div>

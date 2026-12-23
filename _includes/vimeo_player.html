@@ -1,1 +1,1 @@
-<iframe src="https://player.vimeo.com/video/{{ include.id }}" frameborder="0" allow="fullscreen" allowfullscreen></iframe>
+<iframe title="Video: {{ include.title | default: page.title | default: "player" | escape }}" src="https://player.vimeo.com/video/{{ include.id }}" frameborder="0" allow="fullscreen" allowfullscreen></iframe>

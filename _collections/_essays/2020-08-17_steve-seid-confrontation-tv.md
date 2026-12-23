@@ -26,7 +26,7 @@ excerpt_separator: <!-- more -->
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/Paik-TV-bra.jpg" alt="image from Nam June Paik and Charlotte Moorman's TV Bra for Living Sculpture"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/Paik-TV-bra.jpg" alt="image from Nam June Paik and Charlotte Moorman's TV Bra for Living Sculpture"/>
     <p class="small"><i>Image from Nam June Paik and Charlotte Moorman's</i> TV Bra for Living Sculpture <i>(1969) from the 1969 exhibition </i>TV as a Creative Medium<i>. Image courtesy <a href="http://www.eai.org/webpages/1163" target="blank">Electronic Arts Intermix</a>.</i></p>
   </div>
 </div>
@@ -39,7 +39,7 @@ To juxtapose “TV” with the word “Creative” was itself an outrageous decl
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/wipe-cycle.jpg" alt="image from Frank Gillette's and Ira Schneider's Wipe Cycle"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/wipe-cycle.jpg" alt="image from Frank Gillette's and Ira Schneider's Wipe Cycle"/>
     <p class="small"><i>Image of Frank Gillette's and Ira Schneider's </i>Wipe Cycle<i> (1969) from Ira Schneider's </i>TV as a Creative Medium (1969—84)<i>. Image courtesy <a href="https://vimeo.com/ondemand/tvasacreativemedium" target="blank">Ira Schneider.</a></i></p>
   </div>
 </div>
@@ -73,7 +73,7 @@ Into this rich ferment came a young journalist, Michael Shamberg, on assignment 
     </div>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/radical-software-issue-1.jpg" alt="cover of issue 1 of Radical Software magazine"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/radical-software-issue-1.jpg" alt="cover of issue 1 of Radical Software magazine"/>
     <p class="small">Radical Software<i>, Volume I, Number 1, Spring 1970. Thanks to Davidson Gigliotti, the </i>Radical Software <i>website.</i></p>
   </div>
 </div>
@@ -97,7 +97,7 @@ With a snarky cut-and-paste design by San Francisco’s Ant Farm, <i>Guerrilla T
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/guerrilla-tv.jpg" alt="cover of Guerrilla Television by Michael Shamberg"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/guerrilla-tv.jpg" alt="cover of Guerrilla Television by Michael Shamberg"/>
     <p class="small">Guerrilla Television<i>, as advertised in</i> Radical Software<i>. Image courtesy Raindance Foundation.</i></p>
   </div>
 </div>
@@ -127,7 +127,7 @@ With the publication of <i>Guerrilla Television</i>, the trajectory from specula
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/williams-shamberg-gear.jpg" alt="Michael Shamberg and Megan Williams surveying portable video equipment"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/williams-shamberg-gear.jpg" alt="Michael Shamberg and Megan Williams surveying portable video equipment"/>
     <p class="small"><i>Megan Williams and Michael Shamberg survey a wealth of portable video gear in the lead-up to the 1972 Democratic National Convention.</i></p>
   </div>
 </div>
@@ -138,7 +138,7 @@ With the publication of <i>Guerrilla Television</i>, the trajectory from specula
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/tvtv-crew.jpg" alt="tvtv crew poses for a group photo in front of the tvtv media van"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/tvtv-crew.jpg" alt="tvtv crew poses for a group photo in front of the tvtv media van"/>
     <p class="small"><i>Approximately half the TVTV crew from the 1972 Convention tapes with the TVTV media van in Miami.</i></p>
   </div>
 </div>
@@ -151,7 +151,7 @@ As makeshift and spontaneous as this venture may have seemed, there was a chasin
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/andy-mann-press-badge.jpg" alt="press credentials for andy mann from the 1972 democratic convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/andy-mann-press-badge.jpg" alt="press credentials for andy mann from the 1972 democratic convention"/>
     <p class="small"><i>Press credential badge for Andy Mann during the 1972 Democratic National Convention.</i></p>
   </div>
 </div>
@@ -164,7 +164,7 @@ The two documentaries veer drastically in style, treatment, and image capture as
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/friedan-steinem.jpg" alt="Betty Friedan and Gloria Steinem at the 1972 democratic convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/friedan-steinem.jpg" alt="Betty Friedan and Gloria Steinem at the 1972 democratic convention"/>
     <p class="small"><i>Betty Friedan speaks at a press conference with Gloria Steinem and other feminist leaders at the 1972 Democratic National Convention.</i></p>
   </div>
 </div>
@@ -176,7 +176,7 @@ TVTV captured this political tumult in a manner that expressed the contentious a
     <p>By the second outing, the Republican National Convention, a different approach emerges. Gone is the off-the-cuff sincerity of Democratic activists and in its place, the studied and humorless replies of lockstep Republicans. This made for coverage that was not about discovery or the serendipitous but about the critique of a prepackaged spectacle in which every gesture was authorized. Guests such as Ronald Reagan, John Wayne, Sammy Davis Jr., Henry Kissinger, and others have their predictable celebrity walk-ons. And the Young Republicans, a brigade of some 3,000 Nixon youth troopers, clearly bewilder the TVTVers as they try to penetrate the hive-mind of these new voters. “It looks to me like it’s a very packaged, plastic kind of thing,” says NBC’s Cassie Mackin, the first woman to report from the convention floor.<sup><a href="#16" id="16a">16</a></sup></p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/tricia-nixon.jpg" alt="Tricia Nixon"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/tricia-nixon.jpg" alt="Tricia Nixon"/>
     <p class="small"><i>Tricia Nixon flashes her smile for donors and delegates during the 1972 Republican National Convention.</i></p>
   </div>
 </div>
@@ -187,7 +187,7 @@ TVTV captured this political tumult in a manner that expressed the contentious a
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/kovic.jpg" alt="Ron Kovic of Vietnam Veterans Against the War"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/kovic.jpg" alt="Ron Kovic of Vietnam Veterans Against the War"/>
     <p class="small"><i>TVTV interviews Ron Kovic of Vietnam Veterans Against the War in Flamingo Park, a center of protests at the 1972 Republican National Convention.</i></p>
   </div>
 </div>
@@ -200,7 +200,7 @@ But there are still more treasures to be found in the resurfaced source footage,
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/skip-cronkite.jpg" alt="Skip Blumberg interviews Walter Cronkite athte 1972 RNC"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/skip-cronkite.jpg" alt="Skip Blumberg interviews Walter Cronkite at the 1972 RNC"/>
     <p class="small"><i>Skip Blumberg interviews Walter Cronkite at the 1972 Republican National Convention.</i></p>
   </div>
 </div>
@@ -219,7 +219,7 @@ One of the more articulate video freaks was Michael Couzens, a young lawyer focu
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/lewis.jpg" alt="John Lewis interviewed at the 1972 republican convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/lewis.jpg" alt="John Lewis interviewed at the 1972 republican convention"/>
     <p class="small"><i>John Lewis interviewed by Maureen Orth at the 1972 Republican National Convention.</i></p>
   </div>
 </div>
@@ -323,7 +323,7 @@ Quote taken from reel \#16295.
 
 <div class="row my-2">
   <div class="col-md-4">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/steve-seid.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/steve-seid.jpg" alt="Portrait of Steve Seid"/>
   </div>
   <div class="col-md-8 text-right">
     <h2>Steve Seid</h2>

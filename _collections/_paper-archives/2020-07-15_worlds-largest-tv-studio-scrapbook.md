@@ -16,7 +16,7 @@ TVTV made this scrapbook during the production of <i>The World’s Largest TV St
   </div>
   <div class="col-sm-4 mx-auto">
     <div class="row p-2">
-      <image src="{{ site.baseurl}}/assets/images/boss-shamberg.jpg" style="width:100%"/>
+      <img src="{{ site.baseurl}}/assets/images/boss-shamberg.jpg" style="width:100%" alt="Scrapbook page headed &quot;Managing the Convention,&quot; captioned &quot;Mission Control: Boss Shamberg,&quot; showing Michael Shamberg on the phone at a cluttered desk"/>
     </div>
   </div>
 </div>
@@ -25,19 +25,19 @@ TVTV made this scrapbook during the production of <i>The World’s Largest TV St
 
 <div class="row p-2">
   <div class="col-sm p-2">
-    <h3>Flip through the entire scrapbook <a href="https://digicoll.lib.berkeley.edu/record/91910">here</a>.</h3>
+    <h2 class="h3">Flip through the entire scrapbook <a href="https://digicoll.lib.berkeley.edu/record/91910">here</a>.</h2>
     <!-- <div class='uv' data-locale='en-GB:English (GB),en-GB:English (GB)' data-config='/api/v1/universalviewer_config?download=1' data-uri='/nanna/iiif/91910/manifest' data-collectionindex='0' data-manifestindex='0' data-sequenceindex='0' data-canvasindex='0' data-xywh='-303,-460,6044,4998' data-rotation='0' style='width:560px; height:420px; background-color: #000'></div><script type='text/javascript' id='embedUV' src='https://digicoll.lib.berkeley.edu/js/uv-2.0.2/lib/embed.js'></script><script type='text/javascript'>/* wordpress fix */</script> -->
   </div>
   <div class="col-sm p-2">
-    <image src="{{ site.baseurl}}/assets/images/convention-snapshot.jpg" style="width:100%"/>
+    <img src="{{ site.baseurl}}/assets/images/convention-snapshot.jpg" style="width:100%" alt="Blurry color snapshot of the crowded, brightly lit convention floor, with someone raising a camera in the foreground"/>
   </div>
   <div class="col-sm p-2">
-    <image src="{{ site.baseurl}}/assets/images/chip-conv.jpg" style="width:100%"/>
+    <img src="{{ site.baseurl}}/assets/images/chip-conv.jpg" style="width:100%" alt="Scrapbook snapshot captioned &quot;EDs on the floor&quot;: Chip Lord on the convention floor"/>
   </div>
 </div>
 
 <div class="row p-2">
   <div class="col-sm p-2">
-    <image src="{{ site.baseurl}}/assets/images/rucker-shave.jpg" style="width:100%"/>
+    <img src="{{ site.baseurl}}/assets/images/rucker-shave.jpg" style="width:100%" alt="Snapshot of Allen Rucker and another TVTV member standing against a wall"/>
   </div>
 </div>

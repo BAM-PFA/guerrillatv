@@ -27,7 +27,7 @@ TVTV’s two political convention videoworks from 1972 (the other being <i>Four 
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/stc.jpg" alt="family birthday snapshot from the 1950s with Happy Brithday Robert spelled in large, awkward letters on the wall"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/stc.jpg" alt="family birthday snapshot from the 1950s with Happy Brithday Robert spelled in large, awkward letters on the wall"/>
     <p class="small"><i>Vernacular snapshot. Author unknown.</i></p>
   </div>
 </div>
@@ -48,10 +48,10 @@ The videos are characterized by an at times unstable signal, middle grays that d
 
 <div class="row">
 	<div class="col mx-auto my-2">
-		<image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-1.jpg" alt="screen grab from The Worlds Largest TV Studio, with handwritten text on screen"></image>
+		<img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-1.jpg" alt="screen grab from The Worlds Largest TV Studio, with handwritten text on screen"/>
 	</div>
 	<div class="col mx-auto my-2">
-		<image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-2.jpg" alt="screen grab from The Worlds Largest TV Studio, with handwritten text on screen"></image>
+		<img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-2.jpg" alt="screen grab from The Worlds Largest TV Studio, with handwritten text on screen"/>
 	</div>
 </div>
 
@@ -63,11 +63,11 @@ The videos also celebrate a new idea of journalism and break with the supposed o
 
 <div class="row">
 	<div class="col mx-auto my-2">
-		<image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-3.jpg" alt="Willie Brown interviewed by TVTV in The World’s Largest TV Studio"></image>
+		<img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-3.jpg" alt="Willie Brown interviewed by TVTV in The World’s Largest TV Studio"/>
 		<p class="small"><i>Willie Brown interviewed by TVTV in </i>The World’s Largest TV Studio</p>
 	</div>
 	<div class="col mx-auto my-2">
-		<image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-4.jpg" alt="Shirley MacLaine in The World’s Largest TV Studio"></image>
+		<img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-4.jpg" alt="Shirley MacLaine in The World’s Largest TV Studio"/>
 		<p class="small"><i>Shirley MacLaine in </i>The World’s Largest TV Studio</p>
 	</div>
 </div>
@@ -104,7 +104,7 @@ Underlying the project and the moment was the optimism of a movement that believ
     </p>
   </div>
   <div class="col-md-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-5.jpg" alt="scene from the 2016 Republican National Convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-5.jpg" alt="scene from the 2016 Republican National Convention"/>
     <p class="small"><i>“Convention Floor, Republican National Convention, Quicken Loans Arena, Cleveland, Ohio,” July 21, 2016, from </i>Power 2016: an American election<i>. Image courtesy Jon Winet.</i></p>
   </div>
 </div>
@@ -122,7 +122,7 @@ Yet I remain convinced that despite their structured, unnatural television studi
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-6.jpg"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-6.jpg" alt="Delegates on the floor of the 2016 Republican National Convention, one woman pointing"/>
 		<p class="small"><i>"Convention Floor, Republican National Convention, Quicken Loans Arena, Cleveland, Ohio," July 20, 2016, from </i>Power 2016: an American election<i>. Image courtesy Jon Winet.</i></p>
   </div>
 </div>
@@ -133,7 +133,7 @@ And in case you missed it: <a href="https://www.youtube.com/watch?v=nVD-qjISeC0&
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-7.jpg"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-7.jpg" alt="Television broadcast screenshot: a speaker at a podium with the presidential seal, before American flags, as audience members film on their phones"/>
 		<p class="small"><i>Screen shot from KENS-5 Television Station Broadcast. Image courtesy Jon Winet.</i></p>
   </div>
 </div>
@@ -144,11 +144,11 @@ And in case you missed it: <a href="https://www.youtube.com/watch?v=nVD-qjISeC0&
 
 <div class="row">
 	<div class="col mx-auto my-2">
-		<image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-8.jpg" alt="Leni Riefenstahl among other Nazis in uniform"></image>
+		<img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-8.jpg" alt="Leni Riefenstahl among other Nazis in uniform"/>
 		<p class="small"><i>Leni Riefenstahl, dressed in a Wehrmacht uniform, during her brief stint as a war correspondent covering Germany’s invasion of Poland in 1939 (public domain).</i></p>
 	</div>
 	<div class="col mx-auto my-2">
-		<image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-9.jpg" alt="Melania Trump addresses a crowd from a podium"></image>
+		<img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-9.jpg" alt="Melania Trump addresses a crowd from a podium"/>
 		<p class="small"><i>First lady Melania Trump speaks on the second day of the Republican National Convention from the Rose Garden of the White House, Tuesday, Aug. 25, 2020, in Washington.” (Evan Vucci/AP)</i></p>
 	</div>
 </div>
@@ -163,7 +163,7 @@ And then there’s this:
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-10.jpg" alt="meme comparing Kimberly Guilfoyle to sreaming Nazi in Raiders of the Lost Ark"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-10.jpg" alt="meme comparing Kimberly Guilfoyle to screaming Nazi in Raiders of the Lost Ark"/>
 		<p class="small"><i>Kimberly Guilfoyle/Nazi from</i>Raiders of the Lost Ark<i> meme. August 24, 2020. Author unknown.</i></p>
   </div>
 </div>
@@ -174,7 +174,7 @@ And then there’s this:
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-11.jpg" alt="empty hall during 2020 Republican convention"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-11.jpg" alt="empty hall during 2020 Republican convention"/>
     <p class="small"><i>The Andrew W. Mellon Auditorium, screen shot from <a href="https://www.politico.com/news/2020/08/25/the-best-worst-and-weirdest-moments-of-gop-convention-night-one-401424">“The best, worst and weirdest moments of Night 1,”</a> August 25, 2020, </i>Politico<i>. Image by Steven Shepard.</i></p>
   </div>
 </div>
@@ -190,7 +190,7 @@ And then there’s this:
     </p>
   </div>
   <div class="col-sm-5 col-xl-6 mx-auto my-2">
-    <image style="width:100%" src="{{ site.baseurl }}/assets/images/winet-12.jpg" alt="Al Gore getting makeup applied during 1992 presidential campaign"></image>
+    <img style="width:100%" src="{{ site.baseurl }}/assets/images/winet-12.jpg" alt="Al Gore getting makeup applied during 1992 presidential campaign"/>
     <p class="small">Spin<i>, Al Gore screenshot.</i></p>
   </div>
 </div>
@@ -251,7 +251,7 @@ By Hanne Mugaas
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-13.jpg" alt="silhouette of camera operator against large LED screen"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-13.jpg" alt="silhouette of camera operator against large LED screen"/>
 		<p class="small"><i>“Democratic National Convention, Wells Fargo Arena, Philadelphia, Pennsylvania”
 July 25, 2016, from </i> Power 2016: an American election<i>. Image courtesy Jon Winet.</i></p>
   </div>
@@ -259,7 +259,7 @@ July 25, 2016, from </i> Power 2016: an American election<i>. Image courtesy Jon
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-14.jpg" alt="newscaster faces a bank of cameras and lights during Democratic National Convention"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-14.jpg" alt="newscaster faces a bank of cameras and lights during Democratic National Convention"/>
 		<p class="small"><i>“Nomination Acceptance <a href="https://youtu.be/pnXiy4D_I8g">Speech</a>, Democratic National Convention, Wells Fargo Arena, Philadelphia, Pennsylvania,” July 28, 2016, from </i>Power 2016: an American election<i>. Image courtesy Jon Winet.</i></p>
   </div>
 </div>
@@ -267,21 +267,21 @@ July 25, 2016, from </i> Power 2016: an American election<i>. Image courtesy Jon
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-15.jpg" alt="newscasters and camera operators at the 2016 Democratic National Convention"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-15.jpg" alt="newscasters and camera operators at the 2016 Democratic National Convention"/>
 		<p class="small"><i>“Democratic National Convention, Wells Fargo Arena, Philadelphia, Pennsylvania,” July 28, 2016, from </i>Power 2016: an American election<i>. Image courtesy Jon Winet.</i></p>
   </div>
 </div>
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-16.jpg" alt="news crews waiting and watching a screen during the 2016 Democratic National Convention"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-16.jpg" alt="news crews waiting and watching a screen during the 2016 Democratic National Convention"/>
 		<p class="small"><i>“Democratic National Convention, Wells Fargo Arena, Philadelphia, Pennsylvania,” July 28, 2016, from </i>Power 2016: an American election<i>. Image courtesy Jon Winet.</i></p>
   </div>
 </div>
 
 <div class="row">
   <div class="col-sm align-self-center text-center">
-    <image style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-17.jpg" alt="news team prepares for a shoot in a dark studio during the 2016 Democratic National Convention"/>
+    <img style="width: 75%" src="{{ site.baseurl }}/assets/images/winet-17.jpg" alt="news team prepares for a shoot in a dark studio during the 2016 Democratic National Convention"/>
 		<p class="small"><i>From </i>Power 2016: an American election<i>. Image courtesy Jon Winet.</i></p>
   </div>
 </div>
@@ -290,7 +290,7 @@ July 25, 2016, from </i> Power 2016: an American election<i>. Image courtesy Jon
 
 <div class="row my-2">
   <div class="col-md-4">
-    <image style="width: 100%" src="{{ site.baseurl }}/assets/images/jon-winet.jpg"/>
+    <img style="width: 100%" src="{{ site.baseurl }}/assets/images/jon-winet.jpg" alt="Portrait of Jon Winet holding a small dog, in front of bookshelves"/>
   </div>
   <div class="col-md-8 text-right">
     <h2>Jon Winet</h2>

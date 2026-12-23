@@ -12,7 +12,7 @@ image: /assets/images/tapes.gif
       </p>
     </div>
     <div class="col">
-      <image style="width: 100%" src="{{ site.baseurl }}/assets/images/tapes.gif"/>
+      <img style="width: 100%" src="{{ site.baseurl }}/assets/images/tapes.gif" alt="TVTV tape box label reading &quot;First Generation Document,&quot; logging McGovern's nomination at the 1972 Democratic convention"/>
     </div>
   </div>
   <div class="col-sm-12 col-md-12 col-lg-6">
@@ -22,7 +22,7 @@ image: /assets/images/tapes.gif
       </p>
     </div>
     <div class="col">
-      <image style="width: 100%" src="{{ site.baseurl }}/assets/images/vault-2.jpg"/>
+      <img style="width: 100%" src="{{ site.baseurl }}/assets/images/vault-2.jpg" alt="Archive shelves of videotape boxes marked with colored dot labels"/>
     </div>
   </div>
 </div>
